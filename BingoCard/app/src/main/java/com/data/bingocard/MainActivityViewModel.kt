@@ -1,8 +1,13 @@
 package com.data.bingocard
 
+import androidx.lifecycle.LiveData
+import androidx.lifecycle.MutableLiveData
 import androidx.lifecycle.ViewModel
 
 class MainActivityViewModel:ViewModel() {
+    private val _bingoBoard = MutableLiveData<Array<IntArray>>(Array(5){ IntArray(5)})
+    val bingoBoard: LiveData<Array<IntArray>> = _bingoBoard
+
     var laneB1:Int = 0
     var laneB2:Int = 0
     var laneB3:Int = 0
@@ -32,7 +37,19 @@ class MainActivityViewModel:ViewModel() {
     var laneO3:Int = 0
     var laneO4:Int = 0
     var laneO5:Int = 0
-    
+
+    //update a live data
+    fun updateBoard(newBoard: Array<IntArray>){
+        newBoard [2][2] = 0 // Ensure center FREE slot stays 0
+        // Creates a deep copy so mutations elsewhere don't accidentally wipe state
+        _bingoBoard.value = Array(5) { row -> newBoard[row].clone() }
+    }
+
+    fun getCurrentBoardCopy(): Array<IntArray> {
+        val current = _bingoBoard.value ?: Array(5) { IntArray(5) }
+        return Array(5) { row -> current[row].clone() }
+    }
+
     //Set to Gray Background
     fun laneB1Gray(){
         laneB1 = 1

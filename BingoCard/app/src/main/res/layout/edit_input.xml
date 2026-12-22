@@ -1,0 +1,410 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:baselineAligned="false"
+            android:orientation="horizontal"
+            android:padding="16dp">
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/inputLetterB"
+                    android:layout_width="match_parent"
+                    android:layout_height="70dp"
+                    android:autofillHints=""
+                    android:importantForAutofill="no"
+                    android:background="@color/white"
+                    android:clickable="false"
+                    android:gravity="center_horizontal"
+                    android:text="@string/lane_B"
+                    android:textAlignment="center"
+                    android:textColor="@color/font_color"
+                    android:textStyle="bold"
+                    tools:targetApi="26" />
+
+                <EditText
+                    android:id="@+id/inputNumberB1"
+                    android:layout_width="match_parent"
+                    android:layout_height="70dp"
+                    android:autofillHints=""
+                    android:importantForAutofill="no"
+                    android:ems="10"
+                    android:hint="@string/hint_B"
+                    android:inputType="number"
+                    android:textAlignment="center" />
+
+                <EditText
+                    android:id="@+id/inputNumberB2"
+                    android:layout_width="match_parent"
+                    android:layout_height="70dp"
+                    android:autofillHints=""
+                    android:importantForAutofill="no"
+                    android:ems="10"
+                    android:hint="@string/hint_B"
+                    android:inputType="number"
+                    android:textAlignment="center" />
+
+                <EditText
+                    android:id="@+id/inputNumberB3"
+                    android:layout_width="match_parent"
+                    android:layout_height="70dp"
+                    android:autofillHints=""
+                    android:importantForAutofill="no"
+                    android:ems="10"
+                    android:hint="@string/hint_B"
+                    android:inputType="number"
+                    android:textAlignment="center" />
+
+                <EditText
+                    android:id="@+id/inputNumberB4"
+                    android:layout_width="match_parent"
+                    android:layout_height="70dp"
+                    android:autofillHints=""
+                    android:importantForAutofill="no"
+                    android:ems="10"
+                    android:hint="@string/hint_B"
+                    android:inputType="number"
+                    android:textAlignment="center" />
+
+                <EditText
+                    android:id="@+id/inputNumberB5"
+                    android:layout_width="match_parent"
+                    android:layout_height="70dp"
+                    android:autofillHints=""
+                    android:importantForAutofill="no"
+                    android:ems="10"
+                    android:hint="@string/hint_B"
+                    android:inputType="number"
+                    android:textAlignment="center" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/inputLetterI"
+                    android:layout_width="match_parent"
+                    android:layout_height="70dp"
+                    android:autofillHints=""
+                    android:importantForAutofill="no"
+                    android:background="@color/white"
+                    android:clickable="false"
+                    android:gravity="center_horizontal"
+                    android:text="@string/lane_I"
+                    android:textAlignment="center"
+                    android:textColor="@color/font_color"
+                    android:textStyle="bold" />
+
+                <EditText
+                    android:id="@+id/inputNumberI1"
+                    android:layout_width="match_parent"
+                    android:layout_height="70dp"
+                    android:autofillHints=""
+                    android:importantForAutofill="no"
+                    android:ems="10"
+                    android:hint="@string/hint_I"
+                    android:inputType="number"
+                    android:textAlignment="center" />
+
+                <EditText
+                    android:id="@+id/inputNumberI2"
+                    android:layout_width="match_parent"
+                    android:layout_height="70dp"
+                    android:autofillHints=""
+                    android:importantForAutofill="no"
+                    android:ems="10"
+                    android:hint="@string/hint_I"
+                    android:inputType="number"
+                    android:textAlignment="center" />
+
+                <EditText
+                    android:id="@+id/inputNumberI3"
+                    android:layout_width="match_parent"
+                    android:layout_height="70dp"
+                    android:autofillHints=""
+                    android:importantForAutofill="no"
+                    android:ems="10"
+                    android:hint="@string/hint_I"
+                    android:inputType="number"
+                    android:textAlignment="center" />
+
+                <EditText
+                    android:id="@+id/inputNumberI4"
+                    android:layout_width="match_parent"
+                    android:layout_height="70dp"
+                    android:autofillHints=""
+                    android:importantForAutofill="no"
+                    android:ems="10"
+                    android:hint="@string/hint_I"
+                    android:inputType="number"
+                    android:textAlignment="center" />
+
+                <EditText
+                    android:id="@+id/inputNumberI5"
+                    android:layout_width="match_parent"
+                    android:layout_height="70dp"
+                    android:autofillHints=""
+                    android:importantForAutofill="no"
+                    android:ems="10"
+                    android:hint="@string/hint_I"
+                    android:inputType="number"
+                    android:textAlignment="center" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/inputLetterN"
+                    android:layout_width="match_parent"
+                    android:layout_height="70dp"
+                    android:autofillHints=""
+                    android:importantForAutofill="no"
+                    android:background="@color/white"
+                    android:clickable="false"
+                    android:gravity="center_horizontal"
+                    android:text="@string/lane_N"
+                    android:textAlignment="center"
+                    android:textColor="@color/font_color"
+                    android:textStyle="bold" />
+
+                <EditText
+                    android:id="@+id/inputNumberN1"
+                    android:layout_width="match_parent"
+                    android:layout_height="70dp"
+                    android:autofillHints=""
+                    android:importantForAutofill="no"
+                    android:ems="10"
+                    android:hint="@string/hint_N"
+                    android:inputType="number"
+                    android:textAlignment="center" />
+
+                <EditText
+                    android:id="@+id/inputNumberN2"
+                    android:layout_width="match_parent"
+                    android:layout_height="70dp"
+                    android:autofillHints=""
+                    android:importantForAutofill="no"
+                    android:ems="10"
+                    android:hint="@string/hint_N"
+                    android:inputType="number"
+                    android:textAlignment="center" />
+
+                <TextView
+                    android:id="@+id/inputNumberN3"
+                    android:layout_width="match_parent"
+                    android:layout_height="0dp"
+                    android:layout_margin="4dp"
+                    android:layout_weight="1"
+                    android:autoSizeTextType="uniform"
+                    android:autofillHints=""
+                    android:importantForAutofill="no"
+                    android:background="@color/white"
+                    android:gravity="center"
+                    android:text="@string/lane_N3"
+                    android:textAlignment="center"
+                    android:textSize="24sp"
+                    android:textStyle="bold"
+                    tools:targetApi="26" />
+
+                <EditText
+                    android:id="@+id/inputNumberN4"
+                    android:layout_width="match_parent"
+                    android:layout_height="70dp"
+                    android:autofillHints=""
+                    android:importantForAutofill="no"
+                    android:ems="10"
+                    android:hint="@string/hint_N"
+                    android:inputType="number"
+                    android:textAlignment="center" />
+
+                <EditText
+                    android:id="@+id/inputNumberN5"
+                    android:layout_width="match_parent"
+                    android:layout_height="70dp"
+                    android:autofillHints=""
+                    android:importantForAutofill="no"
+                    android:ems="10"
+                    android:hint="@string/hint_N"
+                    android:inputType="number"
+                    android:textAlignment="center" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/inputLetterG"
+                    android:layout_width="match_parent"
+                    android:layout_height="70dp"
+                    android:autofillHints=""
+                    android:importantForAutofill="no"
+                    android:background="@color/white"
+                    android:clickable="false"
+                    android:gravity="center_horizontal"
+                    android:text="@string/lane_G"
+                    android:textAlignment="center"
+                    android:textColor="@color/font_color"
+                    android:textStyle="bold" />
+
+                <EditText
+                    android:id="@+id/inputNumberG1"
+                    android:layout_width="match_parent"
+                    android:layout_height="70dp"
+                    android:autofillHints=""
+                    android:importantForAutofill="no"
+                    android:ems="10"
+                    android:hint="@string/hint_G"
+                    android:inputType="number"
+                    android:textAlignment="center" />
+
+                <EditText
+                    android:id="@+id/inputNumberG2"
+                    android:layout_width="match_parent"
+                    android:layout_height="70dp"
+                    android:autofillHints=""
+                    android:importantForAutofill="no"
+                    android:ems="10"
+                    android:hint="@string/hint_G"
+                    android:inputType="number"
+                    android:textAlignment="center" />
+
+                <EditText
+                    android:id="@+id/inputNumberG3"
+                    android:layout_width="match_parent"
+                    android:layout_height="70dp"
+                    android:autofillHints=""
+                    android:importantForAutofill="no"
+                    android:ems="10"
+                    android:hint="@string/hint_G"
+                    android:inputType="number"
+                    android:textAlignment="center" />
+
+                <EditText
+                    android:id="@+id/inputNumberG4"
+                    android:layout_width="match_parent"
+                    android:layout_height="70dp"
+                    android:autofillHints=""
+                    android:importantForAutofill="no"
+                    android:ems="10"
+                    android:hint="@string/hint_G"
+                    android:inputType="number"
+                    android:textAlignment="center" />
+
+                <EditText
+                    android:id="@+id/inputNumberG5"
+                    android:layout_width="match_parent"
+                    android:layout_height="70dp"
+                    android:autofillHints=""
+                    android:importantForAutofill="no"
+                    android:ems="10"
+                    android:hint="@string/hint_G"
+                    android:inputType="number"
+                    android:textAlignment="center" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/inputLetterO"
+                    android:layout_width="match_parent"
+                    android:layout_height="70dp"
+                    android:autofillHints=""
+                    android:importantForAutofill="no"
+                    android:background="@color/white"
+                    android:clickable="false"
+                    android:gravity="center_horizontal"
+                    android:text="@string/lane_O"
+                    android:textAlignment="center"
+                    android:textColor="@color/font_color"
+                    android:textStyle="bold" />
+
+                <EditText
+                    android:id="@+id/inputNumberO1"
+                    android:layout_width="match_parent"
+                    android:layout_height="70dp"
+                    android:autofillHints=""
+                    android:importantForAutofill="no"
+                    android:ems="10"
+                    android:hint="@string/hint_O"
+                    android:inputType="number"
+                    android:textAlignment="center" />
+
+                <EditText
+                    android:id="@+id/inputNumberO2"
+                    android:layout_width="match_parent"
+                    android:layout_height="70dp"
+                    android:autofillHints=""
+                    android:importantForAutofill="no"
+                    android:ems="10"
+                    android:hint="@string/hint_O"
+                    android:inputType="number"
+                    android:textAlignment="center" />
+
+                <EditText
+                    android:id="@+id/inputNumberO3"
+                    android:layout_width="wrap_content"
+                    android:layout_height="70dp"
+                    android:autofillHints=""
+                    android:importantForAutofill="no"
+                    android:ems="10"
+                    android:hint="@string/hint_O"
+                    android:inputType="number"
+                    android:textAlignment="center" />
+
+                <EditText
+                    android:id="@+id/inputNumberO4"
+                    android:layout_width="match_parent"
+                    android:layout_height="70dp"
+                    android:autofillHints=""
+                    android:importantForAutofill="no"
+                    android:ems="10"
+                    android:hint="@string/hint_O"
+                    android:inputType="number"
+                    android:textAlignment="center" />
+
+                <EditText
+                    android:id="@+id/inputNumberO5"
+                    android:layout_width="match_parent"
+                    android:layout_height="70dp"
+                    android:autofillHints=""
+                    android:importantForAutofill="no"
+                    android:ems="10"
+                    android:hint="@string/hint_O"
+                    android:inputType="number"
+                    android:textAlignment="center" />
+
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+
+</LinearLayout>

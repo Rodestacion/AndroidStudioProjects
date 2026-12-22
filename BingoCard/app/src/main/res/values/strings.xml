@@ -35,4 +35,18 @@
     <string name="lane_O3">O3</string>
     <string name="lane_O4">O4</string>
     <string name="lane_O5">O5</string>
+
+    <string name="hint_B">1~15</string>
+    <string name="hint_I">16~30</string>
+    <string name="hint_N">31~45</string>
+    <string name="hint_G">46~60</string>
+    <string name="hint_O">61~75</string>
+
+    <string name="editMenuText">Set Card Numbers</string>
+    <string name="menu_modify">Modify Numbers</string>
+    <string name="clear_background">Clear Background</string>
+
+    <string name="saveText">Save</string>
+    <string name="cancelText">Cancel</string>
+
 </resources>
